@@ -13,7 +13,7 @@
   "devDependencies": {
     "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@types/node": "^26.6.12",
-    "svelte": "^5.61.1",
+    "svelte": "^5.63.0",
     "svelte-check": "^4.8.2",
     "svelte-copy": "^2.0.0",
     "typescript": "^6.0.3",
