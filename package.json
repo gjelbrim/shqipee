@@ -11,7 +11,7 @@
     "check": "svelte-check --tsconfig ./jsconfig.json"
   },
   "devDependencies": {
-    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@sveltejs/vite-plugin-svelte": "^7.4.0",
     "@types/node": "^26.6.12",
     "svelte": "^5.61.1",
     "svelte-check": "^4.8.2",
